@@ -260,6 +260,24 @@ input:focus-visible,textarea:focus-visible{outline:2px solid var(--terra);outlin
 .form-out[hidden]{display:none}
 .err{color:var(--terra);font-size:14px;margin:8px 0 0}
 
+/* MailerLite inquiry form (styled to match the original site form) */
+.ml-form-embedContainer{max-width:760px}
+.ml-form-embedContainer form.inq,.ml-form-embedContainer .ml-form-formContent{display:grid;gap:44px;max-width:760px}
+.ml-form-embedContainer .ml-field-group{margin:0;padding:0;border:0;min-width:0}
+.ml-form-embedContainer .opt.custom-control{position:relative}
+.ml-form-embedContainer .opt .custom-control-label{flex:1;align-self:stretch;display:flex;align-items:center;margin:-12px 0;padding:12px 0;cursor:pointer}
+.ml-form-embedContainer .ml-form-recaptcha{min-height:78px}
+.ml-form-embedContainer .ml-form-recaptcha.ml-error iframe{border:solid 1px #A8323E}
+.ml-form-embedContainer .ml-error input[type=text],.ml-form-embedContainer .ml-error input[type=email],.ml-form-embedContainer .ml-error textarea{border-bottom-color:#A8323E}
+.ml-form-embedContainer .ml-error .custom-checkbox-radio-list{outline:1px solid #A8323E;outline-offset:6px}
+.ml-form-embedContainer .ml-field-group.ml-error::after,.ml-form-embedContainer .ml-form-fieldRow.ml-error>.ml-field-group::after{content:"Please complete this field.";display:block;color:#A8323E;font-size:14px;margin-top:10px}
+.ml-form-embedContainer .ml-field-email.ml-error::after,.ml-form-embedContainer .ml-form-fieldRow.ml-error>.ml-field-email::after{content:"Please enter a valid email address."}
+.ml-form-embedContainer .ml-form-embedSubmitLoad{display:inline-block;width:20px;height:20px}
+.ml-form-embedContainer .ml-form-embedSubmitLoad:after{content:" ";display:block;width:11px;height:11px;margin:1px;border-radius:50%;border:4px solid #fff;border-color:#fff #fff #fff transparent;animation:ml-form-embedSubmitLoad 1.2s linear infinite}
+@keyframes ml-form-embedSubmitLoad{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+.ml-form-embedContainer .ml-form-successBody{max-width:760px}
+@media (max-width:480px){.ml-form-embedContainer .ml-form-recaptcha{width:220px!important}.ml-form-embedContainer .g-recaptcha{transform:scale(.78);-webkit-transform:scale(.78);transform-origin:0 0;-webkit-transform-origin:0 0}}
+
 /* featured story */
 .story{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(24px,3vw,48px)}
 .story .l{grid-column:1 / span 5}
@@ -1665,47 +1683,83 @@ footer.site.foot-compact{padding:clamp(36px,4vw,52px) 0 22px}
         <p>You do not need to know exactly which form of work is right for you. Share what is drawing you here, and Rina will respond personally about the most appropriate place to begin.</p>
       </div>
       <div class="c-body">
-        <form class="inq" id="inq-form" novalidate>
-          <div><label class="q" for="f-name">Name</label><input type="text" id="f-name" name="name" autocomplete="name" required></div>
-          <div><label class="q" for="f-email">Email</label><input type="email" id="f-email" name="email" autocomplete="email" required></div>
-          <div><label class="q" for="f-where">Where are you based?</label><input type="text" id="f-where" name="where" autocomplete="address-level2"></div>
-          <fieldset>
-            <legend>Which form of work are you considering?</legend>
-            <div class="opts">
-              <label class="opt"><input type="radio" name="work" value="Focused Coaching" data-key="focused-coaching"> Focused Coaching</label>
-              <label class="opt"><input type="radio" name="work" value="Private Study" data-key="private-study"> Private Study</label>
-              <label class="opt"><input type="radio" name="work" value="Private Rope Journey" data-key="rope-journey"> Private Rope Journey</label>
-              <label class="opt"><input type="radio" name="work" value="Sacred Feminine Touch Ceremony" data-key="sftc"> Sacred Feminine Touch Ceremony</label>
-              <label class="opt"><input type="radio" name="work" value="Rituals of Containment Mentorship" data-key="mentorship"> Rituals of Containment Mentorship</label>
-              <label class="opt"><input type="radio" name="work" value="Something else / I'm not sure yet" data-key="unsure"> Something else / I’m not sure yet</label>
+        <div id="mlb2-49061075" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-49061075">
+          <div class="ml-form-align-center">
+            <div class="ml-form-embedWrapper embedForm">
+              <div class="ml-form-embedBody ml-form-embedBodyHorizontal row-form">
+                <form class="inq ml-block-form" id="inq-form" action="https://assets.mailerlite.com/jsonp/237064/forms/205130421462107707/subscribe" data-code="" method="post" target="_blank">
+                  <div class="ml-form-formContent">
+                    <div class="ml-form-fieldRow">
+                      <div class="ml-field-group ml-field-name ml-validate-required"><label class="q" for="f-name">First name</label><input type="text" id="f-name" class="form-control" data-inputmask="" name="fields[name]" aria-required="true" autocomplete="given-name"></div>
+                    </div>
+                    <div class="ml-form-fieldRow">
+                      <div class="ml-field-group ml-field-last_name"><label class="q" for="f-last">Last name</label><input type="text" id="f-last" class="form-control" data-inputmask="" name="fields[last_name]" autocomplete="family-name"></div>
+                    </div>
+                    <div class="ml-form-fieldRow">
+                      <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required"><label class="q" for="f-email">Email</label><input type="email" id="f-email" class="form-control" data-inputmask="" name="fields[email]" aria-required="true" autocomplete="email"></div>
+                    </div>
+                    <div class="ml-form-fieldRow">
+                      <div class="ml-field-group ml-field-city ml-validate-required"><label class="q" for="f-where">Where are you based?</label><input type="text" id="f-where" class="form-control" data-inputmask="" name="fields[city]" aria-required="true" autocomplete="address-level2"></div>
+                    </div>
+                    <div class="ml-form-fieldRow">
+                      <fieldset class="ml-field-group ml-field-which_form_of_work_are_you_considering ml-validate-required">
+                        <legend>Which form of work are you considering?</legend>
+                        <div class="opts custom-checkbox-radio-list">
+              <div class="opt custom-control custom-radio"><input aria-required="true" name="fields[which_form_of_work_are_you_considering]" class="custom-control-input" type="radio" value="Focused Coaching" id="ml-work-0" data-key="focused-coaching"><label class="custom-control-label" for="ml-work-0">Focused Coaching</label></div>
+              <div class="opt custom-control custom-radio"><input aria-required="true" name="fields[which_form_of_work_are_you_considering]" class="custom-control-input" type="radio" value="Private Study" id="ml-work-1" data-key="private-study"><label class="custom-control-label" for="ml-work-1">Private Study</label></div>
+              <div class="opt custom-control custom-radio"><input aria-required="true" name="fields[which_form_of_work_are_you_considering]" class="custom-control-input" type="radio" value="Private Rope Journey" id="ml-work-2" data-key="rope-journey"><label class="custom-control-label" for="ml-work-2">Private Rope Journey</label></div>
+              <div class="opt custom-control custom-radio"><input aria-required="true" name="fields[which_form_of_work_are_you_considering]" class="custom-control-input" type="radio" value="Sacred Feminine Touch Ceremony" id="ml-work-3" data-key="sftc"><label class="custom-control-label" for="ml-work-3">Sacred Feminine Touch Ceremony</label></div>
+              <div class="opt custom-control custom-radio"><input aria-required="true" name="fields[which_form_of_work_are_you_considering]" class="custom-control-input" type="radio" value="Rituals of Containment Mentorship" id="ml-work-4" data-key="mentorship"><label class="custom-control-label" for="ml-work-4">Rituals of Containment Mentorship</label></div>
+              <div class="opt custom-control custom-radio"><input aria-required="true" name="fields[which_form_of_work_are_you_considering]" class="custom-control-input" type="radio" value="Something else / I’m not sure yet" id="ml-work-5" data-key="unsure"><label class="custom-control-label" for="ml-work-5">Something else / I’m not sure yet</label></div>
+                        </div>
+                      </fieldset>
+                    </div>
+                    <div class="ml-form-fieldRow">
+                      <fieldset class="ml-field-group ml-field-are_you_inquiring_for_yourself_or_with_someone_else ml-validate-required">
+                        <legend>Are you inquiring for yourself or with someone else?</legend>
+                        <div class="opts custom-checkbox-radio-list">
+              <div class="opt custom-control custom-radio"><input aria-required="true" name="fields[are_you_inquiring_for_yourself_or_with_someone_else]" class="custom-control-input" type="radio" value="For myself" id="ml-who-0"><label class="custom-control-label" for="ml-who-0">For myself</label></div>
+              <div class="opt custom-control custom-radio"><input aria-required="true" name="fields[are_you_inquiring_for_yourself_or_with_someone_else]" class="custom-control-input" type="radio" value="With a partner" id="ml-who-1"><label class="custom-control-label" for="ml-who-1">With a partner</label></div>
+              <div class="opt custom-control custom-radio"><input aria-required="true" name="fields[are_you_inquiring_for_yourself_or_with_someone_else]" class="custom-control-input" type="radio" value="As a practitioner" id="ml-who-2"><label class="custom-control-label" for="ml-who-2">As a practitioner</label></div>
+              <div class="opt custom-control custom-radio"><input aria-required="true" name="fields[are_you_inquiring_for_yourself_or_with_someone_else]" class="custom-control-input" type="radio" value="Something else" id="ml-who-3"><label class="custom-control-label" for="ml-who-3">Something else</label></div>
+                        </div>
+                      </fieldset>
+                    </div>
+                    <div class="ml-form-fieldRow">
+                      <div class="ml-field-group ml-field-why_are_you_interested_in_joining_this_exploration_what_is_your_intention ml-validate-required"><label class="q" for="f-why">What is drawing you to this work at this time?</label><textarea id="f-why" class="form-control" name="fields[why_are_you_interested_in_joining_this_exploration_what_is_your_intention]" aria-required="true" maxlength="1024"></textarea></div>
+                    </div>
+                    <div class="ml-form-fieldRow">
+                      <div class="ml-field-group ml-field-what_is_your_intention_for_this_workshop ml-validate-required"><label class="q" for="f-q">Is there a particular question, intention or area of your life or practice you would like to explore?</label><textarea id="f-q" class="form-control" name="fields[what_is_your_intention_for_this_workshop]" aria-required="true" maxlength="1024"></textarea></div>
+                    </div>
+                    <div class="ml-form-fieldRow">
+                      <div class="ml-field-group ml-field-what_is_your_experience_with_spiritual_practices_and_healing_modalities ml-validate-required"><label class="q" for="f-exp">Do you have any previous experience with coaching, somatic work, Shibari, bodywork or related practices?</label><p class="hint"><em>Previous experience is not required. This simply helps Rina understand where you are beginning.</em></p><textarea id="f-exp" class="form-control" name="fields[what_is_your_experience_with_spiritual_practices_and_healing_modalities]" aria-required="true" maxlength="1024"></textarea></div>
+                    </div>
+                    <div class="ml-form-fieldRow ml-last-item">
+                      <div class="ml-field-group ml-field-questions_or_concerns ml-validate-required"><label class="q" for="f-well">Is there anything relevant to your physical or emotional well-being that Rina should know when considering this work?</label><p class="hint"><em>You do not need to share your entire personal history here—only what feels important at this stage.</em></p><textarea id="f-well" class="form-control" name="fields[questions_or_concerns]" aria-required="true" maxlength="1024"></textarea></div>
+                    </div>
+                  </div>
+                  <div class="ml-form-recaptcha ml-validate-required">
+                    <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div>
+                  </div>
+                  <input type="hidden" name="ml-submit" value="1">
+                  <div>
+                    <div class="ml-form-embedSubmit">
+                      <button class="btn primary" type="submit">Send inquiry <svg class="arr" aria-hidden="true" viewBox="0 0 22 10"><use href="#ar"/></svg></button>
+                      <button disabled="disabled" style="display:none" type="button" class="btn loading"><div class="ml-form-embedSubmitLoad"></div><span class="sr">Loading...</span></button>
+                    </div>
+                    <p class="caption" style="margin-top:20px"><em>Rina reviews each inquiry personally and will respond within several business days.</em></p>
+                  </div>
+                  <input type="hidden" name="anticsrf" value="true">
+                </form>
+              </div>
+              <div class="ml-form-successBody row-success form-out" style="display:none" tabindex="-1">
+                <div class="ml-form-successContent">
+                  <p class="label">Thank you!</p>
+                  <p style="max-width:none">I'll be in touch soon.</p>
+                </div>
+              </div>
             </div>
-          </fieldset>
-          <fieldset>
-            <legend>Are you inquiring for yourself or with someone else?</legend>
-            <div class="opts">
-              <label class="opt"><input type="radio" name="who" value="For myself"> For myself</label>
-              <label class="opt"><input type="radio" name="who" value="With a partner"> With a partner</label>
-              <label class="opt"><input type="radio" name="who" value="As a practitioner"> As a practitioner</label>
-              <label class="opt"><input type="radio" name="who" value="Something else"> Something else</label>
-            </div>
-          </fieldset>
-          <div><label class="q" for="f-why">What is drawing you to this work at this time?</label><textarea id="f-why" name="why"></textarea></div>
-          <div><label class="q" for="f-q">Is there a particular question, intention or area of your life or practice you would like to explore?</label><textarea id="f-q" name="question"></textarea></div>
-          <div><label class="q" for="f-exp">Do you have any previous experience with coaching, somatic work, Shibari, bodywork or related practices?</label><p class="hint"><em>Previous experience is not required. This simply helps Rina understand where you are beginning.</em></p><textarea id="f-exp" name="experience"></textarea></div>
-          <div><label class="q" for="f-well">Is there anything relevant to your physical or emotional well-being that Rina should know when considering this work?</label><p class="hint"><em>You do not need to share your entire personal history here—only what feels important at this stage.</em></p><textarea id="f-well" name="wellbeing"></textarea></div>
-          <div>
-            <button class="btn" type="submit">Send inquiry <svg class="arr" aria-hidden="true" viewBox="0 0 22 10"><use href="#ar"/></svg></button>
-            <p class="err" id="inq-err" role="alert" hidden></p>
-            <p class="caption" style="margin-top:20px"><em>Rina reviews each inquiry personally and will respond within several business days.</em></p>
           </div>
-        </form>
-        <div class="form-out" id="inq-out" hidden tabindex="-1">
-          <p class="label">Your inquiry is ready</p>
-          <p style="max-width:none" id="inq-status">Your email app should open with this inquiry addressed to <strong>vulnerabilitycoaching@gmail.com</strong>. Press send there to deliver it.</p>
-          <p class="mail-note" id="inq-fallback">If nothing opened, copy the message below and email it to vulnerabilitycoaching@gmail.com.</p>
-          <label class="sr" for="inq-text">Your inquiry</label>
-          <textarea id="inq-text" readonly></textarea>
-          <div class="actions" style="margin-top:20px"><a class="btn" id="inq-mail" href="mailto:vulnerabilitycoaching@gmail.com">Open email again <svg class="arr" aria-hidden="true" viewBox="0 0 22 10"><use href="#ar"/></svg></a><button class="btn btn-line" type="button" id="inq-copy">Copy inquiry</button><button class="tlink" type="button" id="inq-edit">Edit inquiry</button></div>
         </div>
       </div>
     </div>
@@ -1775,7 +1829,7 @@ footer.site.foot-compact{padding:clamp(36px,4vw,52px) 0 22px}
     if(h==='ways'){setTimeout(function(){var el=document.getElementById('ways');if(el)window.scrollTo({top:el.getBoundingClientRect().top+window.pageYOffset-70,behavior:'smooth'});},60);}
   }
   /* fade-in on scroll */
-  var RV_SEL='.eyebrow,h1,h2,h3,p,.actions,.photo,.tile,.band,.qs li,.plain-list li,.who-list li,.benefit,.pod,form.inq>*,.t-who';
+  var RV_SEL='.eyebrow,h1,h2,h3,p,.actions,.photo,.tile,.band,.qs li,.plain-list li,.who-list li,.benefit,.pod,form.inq .ml-form-formContent>*,form.inq>.ml-form-recaptcha,form.inq>div:not(.ml-form-formContent),.t-who';
   var canRv='IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var io=null;
   function reveal(page){
@@ -1815,7 +1869,7 @@ footer.site.foot-compact{padding:clamp(36px,4vw,52px) 0 22px}
 
   menuBtn.addEventListener('click',function(){var o=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',o?'true':'false');});
   function setInterest(k){
-    var el=document.querySelector('input[name="work"][data-key="'+k+'"]');
+    var el=document.querySelector('input[name="fields[which_form_of_work_are_you_considering]"][data-key="'+k+'"]');
     if(el)el.checked=true;
   }
   document.addEventListener('click',function(e){
@@ -1830,37 +1884,18 @@ footer.site.foot-compact{padding:clamp(36px,4vw,52px) 0 22px}
     if(t.hasAttribute('data-pending'))toast('This link is not connected yet.');
   });
 
-  /* ---- inquiry form: opens the visitor's email app addressed to Rina ---- */
-  var TO='vulnerabilitycoaching@gmail.com';
-  var form=document.getElementById('inq-form'),out=document.getElementById('inq-out'),txt=document.getElementById('inq-text'),err=document.getElementById('inq-err'),mailBtn=document.getElementById('inq-mail');
-  function val(n){var el=form.elements[n];return el&&el.value?el.value.trim():'';}
-  function pick(n){var el=form.querySelector('input[name="'+n+'"]:checked');return el?el.value:'';}
-  form.addEventListener('submit',function(e){
-    e.preventDefault();
-    var name=val('name'),email=val('email');
-    if(!name||!/^\S+@\S+\.\S+$/.test(email)){
-      err.hidden=false;err.textContent=!name?'Please add your name.':'Please add a valid email address so Rina can reply.';
-      (name?form.elements.email:form.elements.name).focus();return;
-    }
-    err.hidden=true;
-    var L=[['Name',name],['Email',email],['Based in',val('where')],['Form of work',pick('work')],['Inquiring',pick('who')],
-      ['What is drawing me to this work',val('why')],['Question or intention',val('question')],['Previous experience',val('experience')],['Well-being notes',val('wellbeing')]];
-    var body=L.filter(function(x){return x[1];}).map(function(x){return x[0]+': '+x[1];}).join('\n\n');
-    txt.value=body;
-    var subject='Inquiry from '+name+(pick('work')?' — '+pick('work'):'');
-    var href='mailto:'+TO+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
-    mailBtn.setAttribute('href',href);
-    form.hidden=true;out.hidden=false;out.focus();
-    try{mailBtn.click();}catch(x){}
-  });
-  document.getElementById('inq-edit').addEventListener('click',function(){out.hidden=true;form.hidden=false;form.elements.name.focus();});
-  document.getElementById('inq-copy').addEventListener('click',function(){
-    txt.select();
-    try{navigator.clipboard.writeText(txt.value).then(function(){toast('Inquiry copied.');},function(){toast('Select the text and copy it.');});}
-    catch(x){toast('Select the text and copy it.');}
-  });
   show();
 })();
 </script>
+<script>
+  function ml_webform_success_49061075() {
+    var $ = ml_jQuery || jQuery;
+    $('.ml-subscribe-form-49061075 .row-success').show();
+    $('.ml-subscribe-form-49061075 .row-form').hide();
+  }
+</script>
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519" type="text/javascript"></script>
+<script>fetch("https://assets.mailerlite.com/jsonp/237064/forms/205130421462107707/takel").catch(function(){});</script>
 </body>
 </html>
