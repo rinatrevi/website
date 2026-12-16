@@ -783,6 +783,29 @@ footer.site.foot-compact{padding:clamp(36px,4vw,52px) 0 22px}
 .rv-on .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv-on .rv{opacity:1;transform:none;transition:none}}
 
+
+/* letters from rina */
+.letters{background:var(--ivory);padding:clamp(64px,8vw,116px) 0;border-top:1px solid var(--rule)}
+.letters-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+.letters-txt{grid-column:1 / span 5}
+.letters-txt h2{margin-bottom:20px;color:var(--plum-ink)}
+.letters-txt p{max-width:44ch;margin:0}
+.letters-form{grid-column:6 / span 7;padding-top:clamp(0px,2.4vw,34px)}
+.letters .ml-form-embedContainer{max-width:none}
+.letters .ml-form-embedWrapper{max-width:none;width:100%}
+.letters form.ml-block-form{display:flex;align-items:flex-end;gap:clamp(20px,2.4vw,32px);max-width:none}
+.letters .ml-form-embedContainer .ml-form-formContent{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(20px,2.4vw,32px);flex:1;max-width:none;margin:0}
+.letters .ml-field-group{position:relative}
+.letters .ml-field-group .q small{font-weight:400;letter-spacing:.02em;opacity:.75;margin-left:4px}
+.letters .ml-field-group.ml-error::after{position:absolute;left:0;top:100%;margin-top:6px;font-size:13px}
+.letters .ml-form-embedSubmit{margin:0;padding:0;align-self:flex-end}
+.letters-txt .eyebrow{margin-bottom:26px}
+.letters .ml-form-successContent p{opacity:1!important;transform:none!important;transition:none!important}
+.letters .ml-form-embedSubmit .btn{white-space:nowrap}
+.letters .ml-form-successBody{max-width:none}
+.letters .ml-form-successContent .l-ok{font-family:var(--display);font-size:clamp(28px,3vw,40px);line-height:1.2;color:var(--plum-ink);margin:0 0 8px;max-width:none}
+.letters .ml-form-successContent .l-ok2{font-size:clamp(17px,1.5vw,20px);color:var(--green);margin:0;max-width:none}
+@media (max-width:860px){.letters-txt,.letters-form{grid-column:1 / -1}.letters-form{padding-top:0}.letters form.ml-block-form{flex-direction:column;align-items:stretch}.letters .ml-form-embedContainer .ml-form-formContent{grid-template-columns:1fr}.letters .ml-form-embedSubmit{padding:0;align-self:stretch}.letters .ml-form-embedSubmit .btn{width:100%;justify-content:center}}
 </style>
 </head>
 <body>
@@ -950,6 +973,49 @@ footer.site.foot-compact{padding:clamp(36px,4vw,52px) 0 22px}
       <p class="intro">You may be drawn to a private experience, a deeper professional practice or an immersive weekend with others.</p>
       <p>Explore the available pathways—or get in touch if you are unsure where to begin.</p>
       <div class="actions" style="justify-content:center"><button class="btn btn-solid" data-scroll="ways">Explore the work <svg class="arr" aria-hidden="true" viewBox="0 0 22 10"><use href="#ar"/></svg></button><a class="btn btn-line" href="#contact">Contact Rina</a></div>
+    </div>
+  </section>
+  <section class="letters" id="letters" aria-labelledby="letters-h">
+    <div class="wrap">
+      <div class="letters-grid">
+        <div class="letters-txt">
+          <p class="eyebrow">Join the list</p>
+          <h2 class="h-page" id="letters-h">Letters from Rina</h2>
+          <p>I write from time to time about vulnerability, intimacy, and what I’m learning in my own life and work. I also share upcoming workshops, schedule or travels, and ways to work with me.</p>
+        </div>
+        <div class="letters-form">
+          <div id="mlb2-11329829" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-11329829">
+            <div class="ml-form-align-center">
+              <div class="ml-form-embedWrapper embedForm">
+                <div class="ml-form-embedBody ml-form-embedBodyHorizontal row-form">
+                  <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/237064/forms/111003052998133285/subscribe" data-code="" method="post" target="_blank">
+                    <div class="ml-form-formContent">
+                      <div class="ml-form-fieldRow">
+                        <div class="ml-field-group ml-field-name"><label class="q" for="l-name">First name <small>(optional)</small></label><input type="text" id="l-name" class="form-control" data-inputmask="" name="fields[name]" autocomplete="given-name"></div>
+                      </div>
+                      <div class="ml-form-fieldRow ml-last-item">
+                        <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required"><label class="q" for="l-email">Email</label><input type="email" id="l-email" class="form-control" data-inputmask="" name="fields[email]" aria-required="true" autocomplete="email"></div>
+                      </div>
+                    </div>
+                    <input type="hidden" name="ml-submit" value="1">
+                    <div class="ml-form-embedSubmit">
+                      <button class="btn btn-line primary" type="submit">Subscribe <svg class="arr" aria-hidden="true" viewBox="0 0 22 10"><use href="#ar"/></svg></button>
+                      <button disabled="disabled" style="display:none" type="button" class="btn btn-line loading"><div class="ml-form-embedSubmitLoad"></div><span class="sr">Loading...</span></button>
+                    </div>
+                    <input type="hidden" name="anticsrf" value="true">
+                  </form>
+                </div>
+                <div class="ml-form-successBody row-success" style="display:none" tabindex="-1" role="status">
+                  <div class="ml-form-successContent">
+                    <p class="l-ok">You’re on the list.</p>
+                    <p class="l-ok2">I’m glad you’re here.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 </main>
@@ -1827,6 +1893,7 @@ footer.site.foot-compact{padding:clamp(36px,4vw,52px) 0 22px}
         <ul>
           <li><a href="#about">About Rina</a></li>
           <li><a href="#books-media">Books &amp; Writing</a></li>
+          <li><a href="#letters">Letters from Rina</a></li>
           <li><a href="#contact">Contact</a></li>
           <li><a class="ico" href="https://www.instagram.com/rina_trevi/?hl=en" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg>IG</a></li>
           <li><a class="ico" href="https://open.spotify.com/show/6doXvqpnlcMh80SyEBBhvh?si=4e8e23fb42d94faf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3M8.5 21h7"/></svg>Happy Place Podcast</a></li>
@@ -1846,7 +1913,7 @@ footer.site.foot-compact{padding:clamp(36px,4vw,52px) 0 22px}
   var dd=document.getElementById('nav-dd'),ddBtn=document.getElementById('dd-btn'),ddMenu=document.getElementById('dd-menu');
   function toast(m){toastEl.textContent=m;toastEl.classList.add('show');clearTimeout(toastT);toastT=setTimeout(function(){toastEl.classList.remove('show');},2600);}
   function hashName(){return (location.hash||'').replace('#','');}
-  function current(){var h=hashName();if(h==='ways')return 'home';return pages[h]?h:'home';}
+  function current(){var h=hashName();if(h==='ways'||h==='letters')return 'home';return pages[h]?h:'home';}
   var first=true;
   function show(){
     var r=current(),h=hashName();
@@ -1861,7 +1928,7 @@ footer.site.foot-compact{padding:clamp(36px,4vw,52px) 0 22px}
     if(!first||r!=='home')window.scrollTo({top:0,behavior:'auto'});
     first=false;
     reveal(pages[r]);
-    if(h==='ways'){setTimeout(function(){var el=document.getElementById('ways');if(el)window.scrollTo({top:el.getBoundingClientRect().top+window.pageYOffset-70,behavior:'smooth'});},60);}
+    if(h==='ways'||h==='letters'){setTimeout(function(){var el=document.getElementById(h);if(el)window.scrollTo({top:el.getBoundingClientRect().top+window.pageYOffset-70,behavior:'smooth'});},60);}
   }
   /* fade-in on scroll */
   var RV_SEL='.eyebrow,h1,h2,h3,p,.actions,.photo,.tile,.band,.qs li,.plain-list li,.who-list li,.benefit,.pod,form.inq .ml-form-formContent>*,form.inq>.ml-form-recaptcha,form.inq>div:not(.ml-form-formContent),.t-who';
@@ -1929,8 +1996,15 @@ footer.site.foot-compact{padding:clamp(36px,4vw,52px) 0 22px}
     $('.ml-subscribe-form-49061075 .row-form').hide();
   }
 </script>
+<script>
+  function ml_webform_success_11329829() {
+    var $ = ml_jQuery || jQuery;
+    $('.ml-subscribe-form-11329829 .row-success').show();
+    $('.ml-subscribe-form-11329829 .row-form').hide();
+  }
+</script>
 <script src="https://www.google.com/recaptcha/api.js" async defer></script>
 <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519" type="text/javascript"></script>
-<script>fetch("https://assets.mailerlite.com/jsonp/237064/forms/205130421462107707/takel").catch(function(){});</script>
+<script>fetch("https://assets.mailerlite.com/jsonp/237064/forms/205130421462107707/takel").catch(function(){});fetch("https://assets.mailerlite.com/jsonp/237064/forms/111003052998133285/takel").catch(function(){});</script>
 </body>
 </html>
